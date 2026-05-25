@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S.S.M. TUTORIALS Admission Form 2026-27</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a, #f59e0b);
+      color: white;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      color: black;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+      text-align: center;
+      color: #1e3a8a;
+      font-size: 38px;
+    }
+
+    h2 {
+      color: #f59e0b;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 8px;
+    }
+
+    .banner {
+      background: linear-gradient(90deg, #2563eb, #f59e0b);
+      color: white;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .checkbox-group,
+    .radio-group {
+      margin-top: 10px;
+    }
+
+    .checkbox-group label,
+    .radio-group label {
+      display: block;
+      font-weight: normal;
+      margin-top: 5px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    table th,
+    table td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+
+    table th {
+      background: #1e3a8a;
+      color: white;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: linear-gradient(90deg, #2563eb, #f59e0b);
+      color: white;
+      border: none;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .submit-btn:hover {
+      opacity: 0.9;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #1e3a8a;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="banner">
+      <h1>🎓 S.S.M. TUTORIALS 🎓</h1>
+      <p>ADMISSION ENQUIRY FORM 2026-27</p>
+      <p>1st to 10th Std | SSC Board | Online & Offline Classes</p>
+    </div>
+
+    <form>
+
+      <h2>👨‍🎓 Student Details</h2>
+
+      <label>Student Full Name</label>
+      <input type="text" required>
+
+      <label>Date of Birth</label>
+      <input type="date">
+
+      <label>Gender</label>
+      <select>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label>Student Mobile Number</label>
+      <input type="tel">
+
+      <label>WhatsApp Number</label>
+      <input type="tel">
+
+      <label>Parent / Guardian Name</label>
+      <input type="text">
+
+      <label>Parent Contact Number</label>
+      <input type="tel">
+
+      <label>Full Address</label>
+      <textarea rows="3"></textarea>
+
+      <h2>📚 Educational Details</h2>
+
+      <label>Current Standard</label>
+      <select>
+        <option>1st Std</option>
+        <option>2nd Std</option>
+        <option>3rd Std</option>
+        <option>4th Std</option>
+        <option>5th Std</option>
+        <option>6th Std</option>
+        <option>7th Std</option>
+        <option>8th Std</option>
+        <option>9th Std</option>
+        <option>10th Std</option>
+      </select>
+
+      <label>Medium</label>
+      <select>
+        <option>English Medium</option>
+        <option>Hindi Medium</option>
+        <option>Marathi Medium</option>
+        <option>Semi-English</option>
+        <option>Semi-Hindi</option>
+        <option>Semi-Marathi</option>
+      </select>
+
+      <label>School Name</label>
+      <input type="text">
+
+      <label>Last Standard Percentage</label>
+      <input type="text">
+
+      <label>Weak Subjects</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox"> Mathematics</label>
+        <label><input type="checkbox"> Science</label>
+        <label><input type="checkbox"> English</label>
+        <label><input type="checkbox"> Marathi</label>
+        <label><input type="checkbox"> Hindi</label>
+      </div>
+
+      <label>Subjects Required</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox"> Maths</label>
+        <label><input type="checkbox"> Science</label>
+        <label><input type="checkbox"> English</label>
+        <label><input type="checkbox"> All Subjects</label>
+      </div>
+
+      <label>Preferred Batch Timing</label>
+      <div class="radio-group">
+        <label><input type="radio" name="batch"> Morning</label>
+        <label><input type="radio" name="batch"> Afternoon</label>
+        <label><input type="radio" name="batch"> Evening</label>
+      </div>
+
+      <label>Class Mode</label>
+      <div class="radio-group">
+        <label><input type="radio" name="mode"> Online</label>
+        <label><input type="radio" name="mode"> Offline</label>
+        <label><input type="radio" name="mode"> Both</label>
+      </div>
+
+      <h2>💰 Fees Structure</h2>
+
+      <table>
+        <tr>
+          <th>Standard</th>
+          <th>Online Fees</th>
+          <th>Offline Fees</th>
+        </tr>
+        <tr>
+          <td>1st – 4th Std</td>
+          <td>₹400</td>
+          <td>₹600</td>
+        </tr>
+        <tr>
+          <td>5th – 7th Std</td>
+          <td>₹500</td>
+          <td>₹700</td>
+        </tr>
+        <tr>
+          <td>8th Std</td>
+          <td>₹700</td>
+          <td>₹1000</td>
+        </tr>
+        <tr>
+          <td>9th Std</td>
+          <td>₹900</td>
+          <td>₹1200</td>
+        </tr>
+        <tr>
+          <td>10th Std</td>
+          <td>₹1200</td>
+          <td>₹1500</td>
+        </tr>
+      </table>
+
+      <h2>🎯 Extra Information</h2>
+
+      <label>Need Free Demo Lecture?</label>
+      <select>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label>How Did You Hear About Us?</label>
+      <select>
+        <option>YouTube</option>
+        <option>Instagram</option>
+        <option>WhatsApp</option>
+        <option>Friends / Family</option>
+        <option>Banner / Poster</option>
+      </select>
+
+      <label>Special Notes / Requirements</label>
+      <textarea rows="4"></textarea>
+
+      <button class="submit-btn">🚀 Submit Admission Enquiry</button>
+
+    </form>
+
+    <div class="footer">
+      📍 S.S.M. TUTORIALS | 📞 +91 7777063758<br>
+      ✨ Learn Today, Lead Tomorrow ✨
+    </div>
+
+  </div>
+
+</body>
+</html>
